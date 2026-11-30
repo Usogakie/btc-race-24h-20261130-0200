@@ -31,14 +31,14 @@ import statistics
 import sys
 
 DEV = '/home/hatch/workspace/makefun/btc-race-24h-20261130-0200-kit/dataset/bars/CBBTC.ndjson.gz'
-OOS = '/tmp/btc4h/btc-race-4h-20261129-1500-kit/dataset/bars/CBBTC.ndjson.gz'
+OOS = '/home/hatch/workspace/makefun/btc-race-4h-20261129-1500-kit/btc-race-4h-20261129-1500-kit/dataset/bars/CBBTC.ndjson.gz'
 
 GRID = [(d, r, tp, ts)
         for d in (0.012, 0.015, 0.018)
         for r in (0.002, 0.003, 0.005)
         for tp in (0.025, 0.0275, 0.03)
         for ts in (0.012, 0.015, 0.02)]
-DEFAULT = (0.015, 0.003, 0.0275, 0.015)
+DEFAULT = (0.012, 0.002, 0.0275, 0.015)
 
 
 def load_raw(path):
